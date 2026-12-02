@@ -238,36 +238,6 @@ const realEstateSchema = {
       },
     ],
   },
-  review: [
-    {
-      '@type': 'Review',
-      author: {
-        '@type': 'Person',
-        name: 'Sarah Johnson',
-      },
-      reviewRating: {
-        '@type': 'Rating',
-        ratingValue: '5',
-        bestRating: '5',
-      },
-      reviewBody:
-        'Dr. Jan Duffy helped us find our dream home in Green Valley. Her expertise in the Henderson market is unmatched!',
-    },
-    {
-      '@type': 'Review',
-      author: {
-        '@type': 'Person',
-        name: 'Michael Chen',
-      },
-      reviewRating: {
-        '@type': 'Rating',
-        ratingValue: '5',
-        bestRating: '5',
-      },
-      reviewBody:
-        'Professional, knowledgeable, and always available. Dr. Duffy made our home buying experience seamless.',
-    },
-  ],
   knowsAbout: [
     'Henderson Real Estate Market',
     'Green Valley Properties',
