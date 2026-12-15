@@ -52,13 +52,14 @@ export default function FAQPage() {
 
                   <div>
                     <h3 className="text-xl font-semibold mb-3 text-gray-700">
-                      Which Henderson neighborhood is best for families?
+                      Which Henderson neighborhoods fit different budgets?
                     </h3>
                     <p className="text-gray-600">
-                      Stephanie Ranch and Whitney Ranch offer nearby public schools,
-                      family amenities, and more affordable pricing. Green
-                      Valley provides luxury family living with top-rated
-                      schools and resort-style communities.
+                      Whitney Ranch and Stephanie Ranch have many homes from
+                      about $400K to $600K, with parks and nearby shopping.
+                      Green Valley runs higher, with golf and resort-style
+                      amenities. Ask for school names and boundaries on any
+                      listing you like.
                     </p>
                   </div>
 
@@ -163,7 +164,7 @@ export default function FAQPage() {
                     </h3>
                     <p className="text-gray-600">
                       Henderson's market shows steady growth with increasing
-                      demand for family homes. Inventory varies by neighborhood,
+                      demand for single-family homes. Inventory varies by neighborhood,
                       but well-maintained properties in good locations typically
                       sell quickly at fair market value.
                     </p>

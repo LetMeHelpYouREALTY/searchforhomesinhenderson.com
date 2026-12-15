@@ -266,7 +266,7 @@ export default function HomePage() {
                 🚛 Relocation Services
               </h3>
               <p className="text-gray-600">
-                Complete assistance for families moving to Henderson from other
+                Complete help for buyers moving to Henderson from other
                 states
               </p>
             </div>
@@ -301,12 +301,12 @@ export default function HomePage() {
             </div>
             <div>
               <h3 className="text-xl font-semibold mb-2">
-                Which Henderson neighborhood is best for families?
+                Which Henderson neighborhoods fit different budgets?
               </h3>
               <p className="text-gray-600">
-                Stephanie Ranch and Whitney Ranch offer nearby public schools,
-                family amenities, and more affordable pricing for growing
-                families.
+                Whitney Ranch and Stephanie Ranch have many homes from about
+                $400K to $600K, with parks and nearby shopping. Green Valley runs
+                higher, with golf and resort-style amenities.
               </p>
             </div>
             <div className="bg-blue-50 p-6 rounded-lg">
@@ -440,7 +440,7 @@ export default function HomePage() {
 
             <div itemScope itemType="https://schema.org/Question">
               <h3 itemProp="name" className="text-xl font-semibold mb-3">
-                Which Henderson neighborhood is best for families?
+                Which Henderson neighborhoods fit different budgets?
               </h3>
               <div
                 itemScope
@@ -461,16 +461,15 @@ export default function HomePage() {
                   >
                     Whitney Ranch
                   </a>{' '}
-                  offer nearby public schools, family amenities, and more affordable
-                  pricing.{' '}
+                  have many homes from about $400K to $600K, with parks and
+                  nearby shopping.{' '}
                   <a
                     href="/neighborhoods/green-valley"
                     className="text-blue-600 hover:underline"
                   >
                     Green Valley
                   </a>{' '}
-                  provides luxury family living with nearby public schools and
-                  resort-style communities.{' '}
+                  runs higher, with golf and resort-style amenities.{' '}
                   <a
                     href="/neighborhoods"
                     className="text-blue-600 hover:underline font-medium"

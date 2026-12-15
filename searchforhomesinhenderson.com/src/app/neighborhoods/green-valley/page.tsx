@@ -350,9 +350,8 @@ export default function GreenValleyPage() {
                   </div>
                   <div className="mt-4 p-3 bg-purple-50 rounded">
                     <p className="text-xs text-purple-800">
-                      <strong>Carpool networks:</strong> Active parent groups
-                      coordinate carpools to most private schools from Green
-                      Valley.
+                      <strong>Drive times:</strong> Listed from central Green
+                      Valley. Check the route at the hours you would drive it.
                     </p>
                   </div>
                 </div>
