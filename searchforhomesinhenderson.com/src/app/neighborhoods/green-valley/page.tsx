@@ -501,7 +501,7 @@ export default function GreenValleyPage() {
               </h2>
               <div className="grid md:grid-cols-3 gap-6">
                 <Link
-                  href="/neighborhoods/anthem"
+                  href="https://www.anthemhenderson.com/"
                   className="bg-white p-6 rounded-lg shadow hover:shadow-lg transition-all group"
                 >
                   <h3 className="text-xl font-semibold mb-3 text-purple-600 group-hover:text-purple-800">
@@ -521,7 +521,7 @@ export default function GreenValleyPage() {
                 </Link>
 
                 <Link
-                  href="/neighborhoods/seven-hills"
+                  href="/neighborhoods"
                   className="bg-white p-6 rounded-lg shadow hover:shadow-lg transition-all group"
                 >
                   <h3 className="text-xl font-semibold mb-3 text-orange-600 group-hover:text-orange-800">
@@ -540,7 +540,7 @@ export default function GreenValleyPage() {
                 </Link>
 
                 <Link
-                  href="/neighborhoods/whitney-ranch"
+                  href="/neighborhoods"
                   className="bg-white p-6 rounded-lg shadow hover:shadow-lg transition-all group"
                 >
                   <h3 className="text-xl font-semibold mb-3 text-blue-600 group-hover:text-blue-800">

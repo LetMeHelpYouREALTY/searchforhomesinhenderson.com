@@ -488,9 +488,6 @@ export default function RootLayout({
         <link rel="preconnect" href="https://em.realscout.com" />
         <link rel="dns-prefetch" href="https://em.realscout.com" />
 
-        {/* Critical CSS */}
-        <link rel="stylesheet" href="/critical.css" />
-
         {/* Resource hints */}
         <link
           rel="preload"
