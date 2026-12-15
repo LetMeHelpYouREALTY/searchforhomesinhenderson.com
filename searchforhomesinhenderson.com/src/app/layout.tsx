@@ -437,7 +437,7 @@ const enhancedLocalSchema = {
   '@type': 'RealEstateAgent',
   name: 'Henderson Homes',
   url: 'https://www.searchforhomesinhenderson.com',
-  telephone: '(702) 555-0123',
+  telephone: '+1-702-500-1064',
   address: {
     '@type': 'PostalAddress',
     streetAddress: '2470 Paseo Verde Parkway, Suite 150',
@@ -615,7 +615,7 @@ export default function RootLayout({
                   2470 Paseo Verde Parkway, Suite 150
                 </p>
                 <p className="text-gray-300 text-sm">Henderson, NV 89074</p>
-                <p className="text-gray-300 text-sm">(702) 555-0123</p>
+                <p className="text-gray-300 text-sm"><a href="tel:+17025001064" className="hover:text-white">(702) 500-1064</a></p>
               </div>
               <div>
                 <h4 className="font-semibold mb-3">🏘️ Service Areas</h4>
