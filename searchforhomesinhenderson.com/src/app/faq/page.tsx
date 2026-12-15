@@ -99,9 +99,9 @@ export default function FAQPage() {
                     <p className="text-gray-600">
                       Henderson has nearby public schools including Green Valley
                       High School, Coronado High School, and various elementary
-                      schools in the Clark County School District. Many families
-                      choose specific neighborhoods based on school ratings and
-                      programs.
+                      schools in the Clark County School District. School
+                      boundaries can change, so confirm the assigned schools for
+                      any home you like.
                     </p>
                   </div>
 
